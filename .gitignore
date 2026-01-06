@@ -1,0 +1,10 @@
+__pycache__
+
+runs
+log
+best_model
+data
+
+*.code-workspace
+.DS_Store
+.ipynb_checkpoints
